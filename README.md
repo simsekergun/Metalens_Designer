@@ -27,6 +27,7 @@ run_metalens_free_space     % library -> design -> focus -> figure
 
 ## do this if matlab crashes
 chmod +x run_metalens_free_space.sh
+
 FS_PRESET=full ./run_metalens_free_space.sh     # or leave out FS_PRESET for 'quick'
 
 
