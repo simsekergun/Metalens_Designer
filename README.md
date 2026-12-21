@@ -18,6 +18,8 @@ in the visible," *Nat. Nanotechnol.* **13**, 220 (2018).
 
 ![Focus vs. wavelength](./figures/viz_6_xz_full.png)
 
+![Numerical vs. experimental results](./figures/compare_focal_spots_vs_experiment_full.png)
+
 ## Quick start
 
 ```matlab
