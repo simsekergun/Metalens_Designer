@@ -1,5 +1,7 @@
 # Free-space achromatic metalens designer (MATLAB)
 
+![System Layout](./figures/viz_5_layout_full.png)
+
 Designs and evaluates TiO2 nanofin metalenses — achromatic and diffractive —
 from first principles: every meta-atom is solved with the discrete dipole
 approximation (DDA), the elements are characterized by their phase and group
@@ -13,6 +15,8 @@ from scratch; no precomputed data files are needed.
 The element geometry and lens specifications follow
 W. T. Chen et al., "A broadband achromatic metalens for focusing and imaging
 in the visible," *Nat. Nanotechnol.* **13**, 220 (2018).
+
+![Focus vs. wavelength](./figures/viz_6_xz_full.png)
 
 ## Quick start
 
